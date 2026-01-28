@@ -258,10 +258,10 @@ export type Experience = {
 export const EXPERIENCE: Experience[] = [
   {
     id: 1,
-    startDate: "Dec 2024",
+    startDate: "JAN 25",
     endDate: "Present",
-    title: "Full Stack Developer",
-    company: "OmniNexus Sdn Bhd",
+    title: "CTO",
+    company: "KALKIN TECHNOLOGIES",
     description: [
       "Built a custom image editor from scratch, cutting $4.8k/year in SaaS costs.",
       "Architected async job queues processing 1k+ AI tasks daily with bulletproof reliability.",
@@ -281,8 +281,8 @@ export const EXPERIENCE: Experience[] = [
   },
   {
     id: 2,
-    startDate: "Apr 2022",
-    endDate: "Dec 2024",
+    startDate: "Apr 2024",
+    endDate: "Dec 2025",
     title: "Freelance Full Stack Developer",
     company: "Self-employed",
     description: [

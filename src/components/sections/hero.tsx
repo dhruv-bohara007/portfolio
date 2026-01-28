@@ -76,7 +76,7 @@ const HeroSection = () => {
                       "cursor-default font-display sm:text-xl md:text-xl whitespace-nowrap bg-clip-text "
                     )}
                   >
-                    A Full Stack Web Developer
+                    A Full Stack Web Developer , AI ML specialist
                   </p>
                 </BlurIn>
               </div>
@@ -103,7 +103,7 @@ const HeroSection = () => {
                           variant={"outline"}
                           className="block w-full overflow-hidden"
                         >
-                          Hire Me
+                          lets collabarate
                         </Button>
                       </Link>
                     </TooltipTrigger>
